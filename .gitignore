@@ -1,0 +1,40 @@
+# Uploads
+wp-content/uploads/
+
+# Cache
+wp-content/cache/
+wp-content/litespeed/
+
+# Backups
+*.zip
+*.tar.gz
+*.sql
+wp-content/updraft/
+wp-content/ai1wm-backups/
+
+# Logs
+*.log
+
+# Env / sensitive
+wp-config.php
+.env
+
+# Vendor/node
+node_modules/
+vendor/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PDF invoices
+wp-content/uploads/wc-pdf-invoices/
+wp-content/uploads/woocommerce-pdf-invoices/
+wp-content/uploads/pdf-invoices/
+
+# Elementor generated CSS
+wp-content/uploads/elementor/css/
+
+# Temp
+tmp/
+temp/
